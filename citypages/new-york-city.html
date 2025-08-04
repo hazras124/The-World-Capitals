@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New York City – World Capital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+        background-image: url('images/nycback.jpg'); /* adjust the path as needed */
+        background-size: cover;          /* Makes image cover entire screen */
+        background-repeat: no-repeat;    /* Prevents image tiling */
+        background-attachment: fixed;    /* Makes background stay in place on scroll */
+        background-position: center;
+        color: #333;
+        margin: 0;
+        padding: 0cqmax;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: 100px auto;
+      background: #0000009c;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .hero {
+      position: relative;
+      height: 300px;
+      overflow: hidden;
+    }
+
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 5em;
+      margin: 0;
+    }
+
+    .hero .score {
+      font-size: 2em;
+      margin-top: 10px;
+    }
+
+    .content {
+      padding: 30px 40px;
+    }
+
+    h2 {
+      font-size: 1.4em;
+      margin-top: 30px;
+      color: #1b90be;
+      border-left: 4px solid #007bff;
+      padding-left: 10px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin-top: 10px;
+      color: rgb(255, 255, 255);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #8a1414;
+      transition: color 0.3s ease;
+    }
+
+    .back-link:hover {
+      color: #027cff;
+    }
+
+    @media (max-width: 600px) {
+      .content {
+        padding: 20px;
+      }
+
+      .hero h1 {
+        font-size: 1.7em;
+      }
+
+      .hero .score {
+        font-size: 1em;
+      }
+
+      h2 {
+        font-size: 1.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      
+      <div class="hero-overlay">
+        <h1>New York City 🇺🇸</h1>
+        <div class="score">Total Score: 55.2 / 60</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <h2>🌍 1. Multiculturalism – 10/10</h2>
+      <p>New York is the most culturally diverse city in the world. Over 180 languages are spoken, and more than a third of residents are foreign-born. Neighborhoods like Queens, Jackson Heights, and Harlem represent a patchwork of global identities.</p>
+
+      <h2>💼 2. Economic Strength – 9.5/10</h2>
+      <p>With the NYSE and NASDAQ, NYC is the financial center of the world. The city's GDP exceeds $1.8 trillion, with strong sectors in finance, tech, media, and fashion, making it one of the richest urban economies globally.</p>
+
+      <h2>🛂 3. Immigration Policy – 8.0/10</h2>
+      <p>Though U.S. federal policies are mixed, NYC champions immigrant protections through sanctuary status and support programs. The city’s diversity is proof of its longstanding welcome to newcomers worldwide.</p>
+
+      <h2>🌐 4. Global Influence – 10/10</h2>
+      <p>Home to the United Nations and iconic brands like The New York Times and Broadway, the city has unrivaled global presence. It influences politics, media, finance, art, and activism at a global scale.</p>
+
+      <h2>🗽 5. Freedom & Rights – 8.5/10</h2>
+      <p>NYC maintains strong civil rights values. It supports LGBTQ+ rights, press freedom, and civic participation, often setting national trends in justice and public discourse.</p>
+
+      <h2>🏙️ 6. Livability – 8.2/10</h2>
+      <p>Despite high costs, NYC offers world-class public transport, education, safety, and culture. From Central Park to world museums and constant innovation, it remains one of the most dynamic places to live.</p>
+
+      <hr style="margin-top: 40px;">
+
+      <p><strong>Why NYC is a World Capital:</strong><br>New York stands alone as a global benchmark. It’s not just a city—it’s a symbol of multicultural success, economic might, global diplomacy, and the bold pursuit of freedom and opportunity. NYC defines what it means to be a world capital.</p>
+
+      <a class="back-link" href="../index.html">← Back to World Capitals</a>
+    </div>
+  </div>
+</body>
+</html>

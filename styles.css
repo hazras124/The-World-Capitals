@@ -1,0 +1,207 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('images/back.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: #000000;
+}
+
+header {
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 2rem;
+  font-family: 'Georgia', serif;
+}
+
+main {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.city {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  background-color: rgba(0, 0, 0, 0.25);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.25s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+  align-items: flex-start;
+  cursor: pointer;
+  flex-wrap: nowrap;
+}
+
+.city:hover {
+  transform: scale(1.015);
+}
+
+.city-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 350px;
+  word-wrap: break-word;
+}
+
+.city-left h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.9rem;
+  color: white;
+}
+
+.city-left img.city-image {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.15);
+}
+
+.city-image-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.score-overlay {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #00d4ff;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.city-right {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2rem;
+}
+
+canvas {
+  width: 250px;
+  height: 250px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.legend {
+  position: static;
+  margin: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  width: 220px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.legend h3 {
+  margin-bottom: 1rem;
+  color: gold;
+  font-size: 1.3rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: end;
+  margin-bottom: 0.6rem;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  margin-right: 0.5rem;
+}
+
+/* Colors matching your chart */
+.color-economic { background-color: #FFD700; }      /* Gold */
+.color-multiculturalism { background-color: #00BFFF; } /* DeepSkyBlue */
+.color-immigration { background-color: #FF69B4; }   /* HotPink */
+.color-influence { background-color: #32CD32; }     /* LimeGreen */
+.color-freedom { background-color: #FF8C00; }       /* DarkOrange */
+.color-livability { background-color: #8A2BE2; }    /* BlueViolet */
+
+@media screen and (max-width: 768px) {
+  .city {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .city-right {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .city-left img {
+    max-height: 200px;
+  }
+
+  .legend {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.color-box {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-icon {
+  font-size: 1rem;
+}
+
+.legend-label {
+  flex: 1;
+  font-weight: 500;
+}
+
+.legend-score {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.flag {
+  margin-right: 0.5rem;
+  font-size: 1.5rem;
+}
